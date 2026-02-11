@@ -1,14 +1,23 @@
 body{
-    background-color: grey;
+    background-color: rgb(0, 0, 0);
 }
 h1 {
+    color: rgb(39, 56, 56);
     background: #2A7B9B;
     background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(33, 204, 73, 1) 56%, rgba(237, 221, 83, 1) 100%);
     text-align: center;
 }
 button{
     border-radius: 0%;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: solid 2px;
+    border-radius: 8px;
+    border-color: rgb(255, 255, 255);
+    background-color: rgb(115, 118, 108);
+    color: rgb(0, 0, 0);
 }
 .img-button{
     text-align: center;
 }
+
