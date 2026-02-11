@@ -20,10 +20,10 @@ const imageEl = document.querySelector('.the-lamp')
 console.log(buttonEl);
 console.log(imageEl);
 //aggiunge un evento dinamico al bottone: quando viene clickato cambia l'immagine di partenza con una nuova inserita nella funzione
-buttonEl.addEventListener('click', function () {
+/* buttonEl.addEventListener('click', function () {
 
     imageEl.src = "./img/yellow_lamp.png"
-})
+}) */
 //crea una variabile con valore booleano 
 let itsOn = false;
 //aggiunge evento dinamico al bottone, quando viene premuto
